@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@400;500&display=swap");
+@import "tailwindcss";
+
+:root {
+  --charcoal: #1c1f1d;
+  --sage: #4a5d4e;
+  --off-white: #f9f8f6;
+  --font-cormorant: "Cormorant Garamond", "Times New Roman", serif;
+  --font-noto-sans: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic",
+    sans-serif;
+  --font-noto-serif: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho",
+    serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--off-white);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--off-white);
+  color: var(--charcoal);
+  font-family: var(--font-noto-sans), sans-serif;
+  font-weight: 300;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+summary,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(74, 93, 78, 0.22);
+}
+
+.font-display {
+  font-family: var(--font-cormorant), serif;
+}
+
+.font-serif-jp {
+  font-family: var(--font-noto-serif), serif;
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes pulse-ring {
+  0% {
+    opacity: 0.55;
+    transform: scale(0.75);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.8);
+  }
+}
+
+.pin-pulse {
+  animation: pulse-ring 1.8s ease-out infinite;
+}
